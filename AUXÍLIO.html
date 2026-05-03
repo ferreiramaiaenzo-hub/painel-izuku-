@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>FF PANEL</title>
+<style>
+body {
+  background: #0a0f1c;
+  color: #00aaff;
+  font-family: Arial;
+  text-align: center;
+}
+.box {
+  border: 2px solid #00aaff;
+  margin: 15px;
+  padding: 15px;
+  border-radius: 10px;
+  background: #050a14;
+}
+button {
+  background: #00aaff;
+  border: none;
+  padding: 10px;
+  color: black;
+  font-weight: bold;
+  margin: 5px;
+  border-radius: 5px;
+}
+input[type=range] {
+  width: 80%;
+}
+</style>
+</head>
+
+<body>
+
+<h1>FREE FIRE PANEL</h1>
+
+<div class="box">
+<h2>AIM</h2>
+<button onclick="alert('Mira Precisa Ativada')">MIRA PRECISA</button>
+<button onclick="alert('Mira Calibrada')">CALIBRAR MIRA</button>
+</div>
+
+<div class="box">
+<h2>SENSIBILIDADE</h2>
+<p>Geral: <input type="range" min="0" max="100"></p>
+<p>Red Dot: <input type="range" min="0" max="100"></p>
+<p>2x: <input type="range" min="0" max="100"></p>
+<p>4x: <input type="range" min="0" max="100"></p>
+</div>
+
+<div class="box">
+<h2>STATUS</h2>
+<button onclick="alert('Sensibilidade Aplicada')">APLICAR</button>
+</div>
+
+<div class="box">
+<h2>FINAL</h2>
+<button onclick="alert('Abrindo Free Fire MAX...')">ENTRAR NO FF MAX</button>
+</div>
+
+</body>
+</html>
